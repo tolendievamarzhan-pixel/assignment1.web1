@@ -1,0 +1,10 @@
+body {
+  background:  linear-gradient(135deg, #fce2ec, #e0f0ff);
+  font-family: Arial, sans-serif;
+}
+h1 {
+  color: darkred;
+}
+p {
+  font-size: 18px;
+}

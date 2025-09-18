@@ -1,14 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+   <!-- External CSS -->
+   <link rel="stylesheet" href="style.css">
+
+   <!-- Internal CSS -->
+    <style>
+    h1 { color: rgb(247, 140, 199); }
+
+    /* селектор по тегу */
+    p { font-size: 18px; } 
+
+    /* селектор по классу */
+    .highlight {
+      background: rgb(160, 155, 155);
+      font-weight: bold;
+    }
+
+    /* селектор по id */
+    #main-title {
+      color: rgb(247, 140, 199);
+      text-align: center;
+    }
+    </style>
+
+    <!-- иконка -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
     <meta charset="UTF-8">
     <title>My First Webpage</title>
 </head>
+
 <body>
 
 <table border="1" width="100%" cellpadding="10">
   <tr>
-    <!-- top, bottom, middle -->
+
     <td width="25%" valign="top">
       <h3>Menu</h3>
       <ul>
@@ -25,8 +52,13 @@
       <h2>Course: Computer Science </h2>
 
       <h3 id="about">About Me</h3>
-      <p>Hello! My name is Marzhan. I am a second-year Computer Science student. My group: IT-2406.
+      <!-- Inline CSS -->
+      <p style="color:rgb(111, 150, 187);">Hello! My name is Marzhan. I am a second-year Computer Science student. My group: IT-2406.
          I enjoy reading romance books 📚 and learning programming 💻.</p>
+
+      <!-- CLASS -->
+      <p class="highlight">This text is highlighted with a class selector!</p>
+      <p class="highlight">CSS (Cascading Style Sheets) describes how HTML elements are displayed.</p>
 
       <h3 id="hobbies">My Hobbies</h3>
       <ol>
@@ -72,6 +104,7 @@
           </tr>
       </table>
 
+      
       <p>Today I feel happy 😊, relaxed ☕, excited and motivated to learn HTML!💻</p>
 
       <h3 id="contact">Contact Me</h3>
@@ -85,12 +118,77 @@
           <label for="color">Favorite Color:</label>
           <input type="color" id="color"><br><br>
 
-          <input type="submit" value="Submit">
+          <input type="submit" value="Submit"> 
       </form>
     </td>
   </tr>
 </table>
 
+
+<!-- Box Model -->
+<h3 style="margin: 10px; color: rgb(48, 48, 54);">
+  Box Model Example
+</h3>
+<div style="margin: 10px; padding: 15px; border: 2px solid rgb(70, 66, 66); background: lightyellow;">
+  This is an example of the CSS box model.
+  <br>Margin - space outside the box, Padding - space inside the box, Border - the frame
+</div>
+
+
+<!-- Positioning -->
+<h3 style="margin: 10px; color: rgb(48, 48, 54);">
+  Positioning Example
+</h3>
+<div style="position: static; background: lightgray; padding: 10px; margin: 5px;">
+  The first block (static) is normal.
+</div>
+
+<div style="position: relative; top: 10px; left: 20px; background: lightgreen; padding: 10px; margin: 5px;">
+  The second (relative) will move slightly down and to the right.
+</div>
+
+<div style="position: absolute; top: 0; right: 0; background: lightcoral; padding: 10px; margin: 5px;">
+ The third (absolute) will "stick" to the upper right corner of the window.
+</div>
+
+
+<!-- CSS Sizing -->
+<h3 style="margin: 10px; color: rgb(48, 48, 54);">
+  Sizing Example
+</h3>
+
+<div style="border: 1px solid #ccc; padding: 15px; width: 60%; margin: 0 auto; background: #e6e4e4;">
+  <p style="font-size: 24px; margin: 8px 0;">Fixed pixels (always 24px)</p>
+  <p style="font-size: 120%; margin: 8px 0;">Relative to parent (16px × 120% = 19.2px)</p>
+  <p style="font-size: 2em; margin: 8px 0;">Relative to parent (16px × 2 = 32px)</p>
+  <p style="font-size: 1.5rem; margin: 8px 0;">Relative to root (16px × 1.5 = 24px)</p>
+</div>
+
+
+<!-- Float and Clear Example -->
+<h3 style="margin: 10px; color: rgb(48, 48, 54);">
+  Float and Clear Example
+</h3>
+
+<div style="border: 1px solid #ccc; padding: 10px; background: #f0f8ff; margin: 10px 0;">
+  <img src="university.jpg.jfif" alt="AITU" width="120" style="float: left; margin-right: 10px;">
+  <p>
+    This picture is on the left. The text goes around the picture.
+  </p>
+  <div style="clear: both;"></div>
+  <p>
+    This text is under the picture because of <b>clear</b>.
+  </p>
+</div>
+
 </body>
+
+
+<!-- div -->
+<div style="background: lightgray; padding: 10px; margin: 20px; text-align: center;">
+  241771@astanait.edu.kz
+</div>
+
+
 </html>
 
